@@ -1,12 +1,20 @@
 {
-  "name": "DJ KENYGPT PRO V4",
-  "short_name": "KENYGPT PRO",
+  "name": "DJ KENYGPT PRO V5",
+  "short_name": "KENYGPT V5",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#08050f",
   "theme_color": "#08050f",
   "icons": [
-    {"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"}
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
