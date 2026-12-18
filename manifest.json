@@ -1,8 +1,1 @@
-{
-  "name": "DJ KENYGPT PRO",
-  "short_name": "KENYGPT PRO",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#08050f",
-  "theme_color": "#08050f"
-}
+{"name":"DJ KENYGPT PRO V10","short_name":"KENYGPT V10","start_url":"./","display":"standalone","background_color":"#08050f","theme_color":"#08050f","description":"Professional dual-deck performance display and beat sync"}
